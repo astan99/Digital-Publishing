@@ -1,7 +1,7 @@
 :root {
     scrollbar-gutter: auto !important;
     --main-font: "Literata", serif;
-    
+    --link-font: "IBM Plex Mono", monospace;
 }
 
 body{
@@ -12,7 +12,11 @@ body{
   background-color: blue;
   color: white;
   border: 1px blue;
-  font-family: var(--main-font);
+  font-family: var(--link-font);
+}
+
+.credit-link{
+  font-family: var(--link-font);
 }
 
 a:hover{
