@@ -1,29 +1,123 @@
-body {
-    background-color: #2e6849;
+:root {
+    scrollbar-gutter: auto !important;
+    --main-font: "Literata", serif;
     
 }
 
-.opaqueContainer {
-    margin-top: 100px;
-    height: 400px;
-    background-color: #4c815f;
-    padding: 100px 0 100px 0;
-    border-radius: 5px;
-    text-align: center; 
-    box-shadow: 0px 0px 5px 3px black inset;
-   
+body{
+  font-family: var(--main-font);  
 }
 
-h1{
-   font-size: 75px;
-    text-align: center;
+.link {
+  background-color: blue;
+  color: white;
+  border: 1px blue;
+  font-family: var(--main-font);
 }
 
-p{
-    font-style: italic;
-    font-size: 18px;
-    text-align: center;
+a:hover{
+  background-color: turquoise;
 }
-a{
-    text-align: center;
+
+.nav {
+  border-top: 1px solid gray;
+}
+
+.footer{
+  border-top: 1px solid gray;
+}
+
+.collection {
+  border-top: 1px solid gray;
+}
+
+.literata {
+  font-family: "Literata", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-mono-thin {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.ibm-plex-mono-extralight {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.ibm-plex-mono-light {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ibm-plex-mono-regular {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-mono-medium {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-mono-semibold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-mono-bold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.ibm-plex-mono-thin-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.ibm-plex-mono-extralight-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.ibm-plex-mono-light-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.ibm-plex-mono-regular-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ibm-plex-mono-medium-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.ibm-plex-mono-semibold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.ibm-plex-mono-bold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
 }
