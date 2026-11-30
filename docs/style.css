@@ -19,10 +19,6 @@ body{
   font-family: var(--link-font);
 }
 
-a:hover{
-  background-color: turquoise;
-}
-
 .nav {
   border-top: 1px solid gray;
 }
