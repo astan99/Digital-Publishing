@@ -8,13 +8,6 @@ body{
   font-family: var(--main-font);  
 }
 
-.link {
-  background-color: blue;
-  color: white;
-  border: 1px blue;
-  font-family: var(--link-font);
-}
-
 .credit-link{
   font-family: var(--link-font);
 }
@@ -29,6 +22,13 @@ body{
 
 .collection {
   border-top: 1px solid gray;
+}
+
+.link {
+  background-color: blue;
+  color: white;
+  border: 1px blue;
+  font-family: var(--link-font);
 }
 
 .literata {
