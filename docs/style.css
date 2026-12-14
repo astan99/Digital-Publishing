@@ -51,10 +51,16 @@ a{
 
 .footer{
   border-top: 1px solid gray;
+  color: #fef8ec;
+  background-color: #1e1e1e;
 }
 
 .collection {
   border-top: 1px solid gray;
+}
+
+.poet{
+  font-style: italic;
 }
 
 .link {
